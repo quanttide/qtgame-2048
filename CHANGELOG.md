@@ -4,6 +4,8 @@
 
 ### Added
 
+- 站点已上线 2048.game.quanttide.com：CDN 接入（源站仍为 `qtgame-merge-site` 桶）、DNS CNAME、`*.game.quanttide.com` 证书绑定与续期重绑清单均已就位
+
 - 分离自 qtgame-merge：整局 2048 迁入本仓，独立演进
 - 初始化仓库：`src/index.html` 一局 2048（4×4，2/4 按 9:1 生成，同数相合、分数累加、合到 2048 提示继续）
 - 操作：方向键、WASD、棋盘滑动；撤销只留一步，用来救手滑
