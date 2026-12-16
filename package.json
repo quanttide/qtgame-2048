@@ -1,0 +1,12 @@
+{
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "intro": "node scripts/intro.mjs",
+    "intro:check": "node scripts/intro.mjs check",
+    "pack:taptap": "node scripts/pack-taptap.mjs"
+  },
+  "devDependencies": {
+    "playwright-core": "^1.65.2"
+  }
+}

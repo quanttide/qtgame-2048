@@ -2,6 +2,7 @@
 
 ## 未发布
 
+- TapTap 上架准备：`scripts/pack-taptap.mjs` 打 H5 包（zip 根下唯一游戏文件夹），`scripts/intro.mjs` 出图标、横竖宣传图、四张实机截图与 16.8 秒录屏，素材入库 `docs/intro/`，`npm run intro:check` 核规格；截图与录屏由脚本内的 expectimax 自动玩家驱动，不注入局面
 - 站点下线：2048.game.quanttide.com 与 merge.game.quanttide.com 从 CDN 删除、DNS 记录清掉、桶 qtgame-merge-site 删掉；`deploy-site.yml` 一并移除（否则再推 main 会把桶建回来）
 
 ## 未发布
