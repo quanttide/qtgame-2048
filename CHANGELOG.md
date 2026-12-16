@@ -2,6 +2,10 @@
 
 ## 未发布
 
+- 站点下线：2048.game.quanttide.com 与 merge.game.quanttide.com 从 CDN 删除、DNS 记录清掉、桶 qtgame-merge-site 删掉；`deploy-site.yml` 一并移除（否则再推 main 会把桶建回来）
+
+## 未发布
+
 ### Added
 
 - 站点已上线 2048.game.quanttide.com：CDN 接入（源站仍为 `qtgame-merge-site` 桶）、DNS CNAME、`*.game.quanttide.com` 证书绑定与续期重绑清单均已就位

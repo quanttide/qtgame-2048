@@ -7,14 +7,13 @@
 | 模块 | 状态 |
 |------|------|
 | 对局（`src/index.html`） | 可玩：方向键 / WASD / 滑动棋盘，合成与计分、撤销一步、最高分本地保存、合到 2048 提示继续 |
-| 站点发布 | push main → OSS + CDN（见 `.github/workflows/deploy-site.yml`） |
+| 站点发布 | 已下线（2048.game.quanttide.com 与 merge.game.quanttide.com 停用，桶 qtgame-merge-site 已删） |
 
 ## 目录结构
 
 ```
 qtgame-2048/
 ├── src/index.html              整局游戏（单文件，零外部依赖）
-├── .github/workflows/          deploy-site.yml（push main 发布站点）
 ├── AGENTS.md                   AI 协作约定
 └── CHANGELOG.md                变更记录
 ```
@@ -28,4 +27,4 @@ python3 -m http.server 8080 --directory src
 
 ## 发布
 
-推到 main 即可，CI 把 `src/index.html` 上传为桶根的 `index.html` 并刷新 CDN。
+站点已下线，不再有发布链路；直接打开 `src/index.html` 即玩。
